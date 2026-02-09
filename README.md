@@ -1,0 +1,3 @@
+# C2 Over DNS
+
+This is a covert command and control (C2) framework that leverages DNS as a communication channel between an attacker server and victim agents. The project implements bidirectional communication using DNS queries and responses—beacons are sent to check in with the C2 server, which responds with base32-encoded commands to execute. Victims can send command output and error messages back through DNS queries, and the framework supports file transfers in both directions with automatic chunking and acknowledgment mechanisms to ensure reliable delivery. Both the attacker and victim components use Scapy to craft raw DNS packets over UDP port 53, making it suitable for environments where DNS traffic is typically allowed through firewalls.

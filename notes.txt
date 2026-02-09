@@ -1,0 +1,2 @@
+#run as sudo via:
+sudo <python full path> <cc.py full path> <attacker_or_victim>
